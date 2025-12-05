@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF5F2; /* Light background */
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.apply_box {
+    max-width: 600px;
+    padding: 40px;
+    background-color: white;
+    margin: 50px auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    border: 2px solid #F5BABB; /* Light accent border */
+}
+
+.title {
+    font-size: 20px;
+    color: #064232; /* Dark green for title */
+}
+
+.form_container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.form_control {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form_control label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #064232; /* Dark green labels */
+}
+
+.form_control input,
+.form_control select,
+.form_control textarea {
+    padding: 10px;
+    border: 1px solid #568F87; /* Medium green border */
+    border-radius: 5px;
+    outline: none;
+    font-size: 14px;
+    background-color: #FFF5F2; /* Light background for fields */
+    color: #064232;
+}
+
+.form_control input:focus,
+.form_control select:focus,
+.form_control textarea:focus {
+    border-color: #F5BABB; /* Light pink focus */
+    background-color: #ffffff; /* White when focused */
+}
+
+textarea {
+    resize: none;
+}
+
+.button {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.button button {
+    padding: 12px 25px;
+    font-size: 16px;
+    background-color: #568F87; /* Medium green button */
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.button button:hover {
+    background-color: #064232; /* Dark green hover */
+}
+
+/* Responsive for small devices */
+@media (max-width: 500px) {
+    .apply_box {
+        padding: 20px;
+    }
+}
+
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    

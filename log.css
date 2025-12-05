@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: aliceblue;
+}
+
+.profile-card {
+  max-width: 370px;
+  width: 100%;
+  background: #fff;
+  border-radius: 24px;
+  padding: 25px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  position: relative; /* ensures text & inline elements center */
+}
+.profile-card::before{
+content: "";
+position: absolute;
+top: 0;
+left: 0;
+height: 36%;
+width: 100%;
+border-radius: 24px 24px 0 0 ;
+background-color: #4070f4;
+}
+.image {
+  position: relative;
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  background-color: #4070f4;
+  padding: 3px;
+  margin: 0 auto 15px; /* centers the image */
+}
+
+.image .profile-img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #fff;
+}
+
+.text.data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.text.data .name {
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.text.data .job {
+  font-size: 16px;
+  color: gray;
+}
+.media-button {
+  display: flex;
+  justify-content: space-evenly;
+  margin: 15px 0;
+}
+
+.media-button .link {
+  color: #fff;
+  padding: 10px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+.media-button a {
+  font-size: 30px;
+  color: #333;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.media-button a:hover {
+  color: #4070f4;
+}
+.buttons {
+  margin: 15px 0;
+}
+
+.button {
+  padding: 8px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #1da1f2;
+  color: #fff;
+  cursor: pointer;
+}
+.profile-card .analytics {
+  display: flex;
+  justify-content: space-evenly;  /* spread them evenly */
+  align-items: center;            /* vertical align center */
+  margin-top: 25px;
+}
+
+.analytics .data {
+  display: flex;
+  align-items: center;   /* icon + number aligned */
+  gap: 6px;              /* space between icon and number */
+  font-size: 1rem;
+  color: #333;
+}
+.data .i{
+  font-size: 10px;
+  margin-right: 6px;
+}
+.data:last-child{
+border-right: none;
+}
+/* ✅ Small phones (max 480px) */
+@media (max-width: 480px) {
+  .profile-card {
+    max-width: 90%;   /* full width on small screens */
+    padding: 15px;
+  }
+  .image {
+    height: 110px;
+    width: 110px;
+  }
+  .text.data .name {
+    font-size: 1.1rem;
+  }
+  .text.data .job {
+    font-size: 0.9rem;
+  }
+  .media-button a {
+    font-size: 24px;
+}
+}
